@@ -6,10 +6,10 @@
 
 | 難度 | 題數 |
 | :---: | ---: |
-| 🟢 Easy | 27 |
+| 🟢 Easy | 28 |
 | 🟡 Medium | 14 |
 | 🔴 Hard | 4 |
-| **Total** | **46** |
+| **Total** | **47** |
 
 ## 📌 需要複習
 
@@ -38,14 +38,14 @@
 | Tag | 題數 |
 | :--- | ---: |
 | Array | 26 |
-| String | 12 |
+| String | 13 |
 | Math | 11 |
 | Hash Table | 9 |
 | Sorting | 7 |
+| Two Pointers | 6 |
 | Dynamic Programming | 5 |
 | Prefix Sum | 5 |
 | Stack | 5 |
-| Two Pointers | 5 |
 | Binary Search | 4 |
 | Bracket Sequences | 3 |
 | Enumeration | 3 |
@@ -118,6 +118,7 @@
 | 3871 | Count Commas in Range II | 🟡 Medium | ⚠️ 不熟 | 1 | Math | [🔗](https://leetcode.com/problems/count-commas-in-range-ii/) | [C++](./solutions/3871.count-commas-in-range-ii.cpp) |
 | 3875 | Construct Uniform Parity Array I | 🟢 Easy | - | 1 | Array, Math | [🔗](https://leetcode.com/problems/construct-uniform-parity-array-i/) | [C++](./solutions/3875.construct-uniform-parity-array-i.cpp) |
 | 3876 | Construct Uniform Parity Array II | 🟡 Medium | - | 1 | Array, Math | [🔗](https://leetcode.com/problems/construct-uniform-parity-array-ii/) | [C++](./solutions/3876.construct-uniform-parity-array-ii.cpp) |
+| 3884 | First Matching Character From Both Ends | 🟢 Easy | - | 1 | Two Pointers, String | [🔗](https://leetcode.com/problems/first-matching-character-from-both-ends/) | [C++](./solutions/3884.first-matching-character-from-both-ends.cpp) |
 | 3903 | Smallest Stable Index I | 🟢 Easy | - | 1 | Array, Prefix Sum | [🔗](https://leetcode.com/problems/smallest-stable-index-i/) | [C++](./solutions/3903.smallest-stable-index-i.cpp) |
 | 3904 | Smallest Stable Index II | 🟡 Medium | - | 2 | Array, Prefix Sum | [🔗](https://leetcode.com/problems/smallest-stable-index-ii/) | [C++](./solutions/3904.smallest-stable-index-ii.cpp) |
 | 3963 | Create Grid With Exactly One Path | 🟢 Easy | - | 1 | - | [🔗](https://leetcode.com/problems/create-grid-with-exactly-one-path/) | [C++](./solutions/3963.create-grid-with-exactly-one-path.cpp) |
@@ -126,6 +127,7 @@
 
 | 題號 | 題目名稱 | 解題日期 |
 | :---: | :--- | :---: |
+| 3884 | First Matching Character From Both Ends | 2026-12-04 |
 | 3360 | Stone Removal Game | 2026-11-26 |
 | 3411 | Maximum Subarray With Equal Products | 2026-11-24 |
 | 2124 | Check if All A's Appears Before All B's | 2026-11-22 |
@@ -135,5 +137,4 @@
 | 1385 | Find the Distance Value Between Two Arrays | 2026-11-06 |
 | 3736 | Minimum Moves to Equal Array Elements III | 2026-11-03 |
 | 3963 | Create Grid With Exactly One Path | 2026-10-27 |
-| 2409 | Count Days Spent Together | 2026-10-24 |
 
